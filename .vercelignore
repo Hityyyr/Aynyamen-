@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.private
+uploads
+backups
+artifacts
+public/downloads
+node_modules
+.next

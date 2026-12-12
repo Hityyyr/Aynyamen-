@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+.private/
+uploads/
+backups/local/*.dump
+artifacts/
+public/downloads/
+*.log
+*.tsbuildinfo
+.vercel
+.DS_Store
