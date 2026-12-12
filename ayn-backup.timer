@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily encrypted Ayn backup (enable on owner server)
+[Timer]
+OnCalendar=*-*-* 03:00:00
+Persistent=true
+Unit=ayn-backup.service
+[Install]
+WantedBy=timers.target

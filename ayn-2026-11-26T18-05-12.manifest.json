@@ -1,0 +1,11 @@
+{
+  "file": "ayn-2026-11-26T18-05-12.dump.gz.enc",
+  "createdAt": "2026-11-26T18:05:12.509Z",
+  "sizeBytes": 15819,
+  "sha256": "3d9a28fdc6c6e002023aaf65c78472f5633583d49209eac46d6ed2bbede5a13d",
+  "encryption": "AES-256-GCM (scrypt-derived key)",
+  "locations": [
+    "backups/local",
+    "backups/offsite"
+  ]
+}

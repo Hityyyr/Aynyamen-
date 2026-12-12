@@ -1,0 +1,13 @@
+[Unit]
+Description=Ayn encrypted handover and backup snapshot
+After=network.target
+[Service]
+Type=oneshot
+User=ayn
+Group=ayn
+WorkingDirectory=/srv/ayn
+EnvironmentFile=/srv/ayn/.env
+ExecStart=/usr/bin/npx tsx scripts/backup.ts
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true

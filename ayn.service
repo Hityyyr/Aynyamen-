@@ -1,0 +1,18 @@
+[Unit]
+Description=Ayn Alyaman web application
+After=network.target
+[Service]
+Type=simple
+User=ayn
+Group=ayn
+WorkingDirectory=/srv/ayn
+EnvironmentFile=/srv/ayn/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/npm run start
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target
